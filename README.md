@@ -1,5 +1,8 @@
-# modeler
+# modeler.js
 
-modeler.js is a library for generative 3D graphics using Model Design Grammars.
+This repository contains the old legacy version of modeler.js. 
 
-See demo at https://modeler.longknot.com.
+New version: https://github.com/longknot/modeler
+Playground: https://modeler.longknot.com
+Documentation: https://longknot.github.io/modeler-docs
+ChatGPT plugin: https://chatgpt.com/plugins?search=modeler.js
